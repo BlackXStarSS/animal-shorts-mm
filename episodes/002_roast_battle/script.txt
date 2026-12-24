@@ -1,0 +1,7 @@
+# character | scene | camera (in/out/pan/shake) | movement for the moving video | Burmese line
+ko_myauk | scene2 | out | smirks, raises one eyebrow, looks her up and down slowly, mocking grin | အန်တီ... ဒီနေ့လည်း Live လား။ ကြည့်တဲ့သူ ရှိရဲ့လား။
+ma_ma_kywe | scene1 | in | proud diva smile, chin up, flips her curly hair, points at the camera with attitude | ရှိတာပေါ့! ငါ့မှာ ဖန်တွေ အများကြီးပဲ။ မင်းမှာတော့ ဆိုင်ကယ်ပဲ ရှိတယ်။
+ko_myauk | scene3 | in | slowly lowers his sunglasses with one finger, unimpressed deadpan stare, tiny smug smirk | အန်တီ့ Live ကြည့်ရင် ကျွန်တော့် ဆိုင်ကယ်တောင် အိပ်ပျော်သွားတယ်။
+ma_ma_kywe | scene6 | shake | eyes go huge, jaw drops in outrage, then she shouts angrily, hair flies up | ဘာ!!! မင်း ငါ့အော်ဒါ နာရီဝက် နောက်ကျတာ ပြောဦးမလား!
+ko_myauk | scene2 | out | shrugs innocently, holds out the food bag, cheeky grin, rolls his eyes | ဆိုင်ကယ်က အန်တီ့ Live ကြည့်ရင်း အိပ်ပျော်သွားလို့ပေါ့။
+ma_ma_kywe | scene1 | in | angry pout, waves at the phone to tell everyone, then pauses and looks awkward and embarrassed | ဒါ Live မှာ အားလုံးကို ပြောလိုက်မယ်! ... ကြည့်တဲ့သူ ရှိရင်ပေါ့။
