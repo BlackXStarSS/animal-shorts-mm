@@ -1,8 +1,7 @@
 # character | scene | camera (in/out/pan/shake) | movement for the moving video | Burmese line
-ma_ma_kywe | scene1 | in | waves excitedly at the phone and talks to the camera with big mouth movements, flips her curly hair | ဟိုင်း ဖန်တို့ရေ! ဒီနေ့ မမကျွဲ Live လာပြီနော်!
-ko_myauk | scene2 | out | the monkey holds out the food bag, talks with a bored face, then shrugs | အော်ဒါ ရောက်ပြီ အန်တီ။
-ma_ma_kywe | scene1 | in | bounces on her feet, points at the phone and talks excitedly | ကိုမျောက်၊ ငါ့ ဖန် တစ်သန်းကို နှုတ်ဆက်လိုက်!
-ko_myauk | scene3 | in | slowly lowers his sunglasses with one finger, talks with a flat deadpan face, sighs | အန်တီ... ကြည့်နေတာ သုံးယောက်ပဲ ရှိတယ်။ တစ်ယောက်က အန်တီ့အမေ။
-maung_bae | scene4 | out | nervously raises both phones and laughs awkwardly while talking, glasses slide down his beak | ကျန်တဲ့ နှစ်ယောက်က ကျွန်တော်ပါ... ဖုန်းနှစ်လုံးနဲ့။
-ma_kyaung | scene5 | pan | struts from left to right showing her phone, laughs and winks, flicks her tail | ငါ့ Live မှာတော့ ငါးထောင် ရှိတယ်နော်။
-ma_ma_kywe | scene6 | shake | screams in shock, jaw drops, hair flies up, stumbles backwards | ဘာ!!! ဘယ်လိုဖြစ်တာလဲ!
+ma_ma_kywe | scene1 | in | huge excited grin, eyebrows raised high, eyes sparkling, waves both hooves at the phone and talks with big expressive mouth movements, bounces happily | ဟိုင်း ဖန်တို့ရေ! ဒီနေ့ မမဝက် Live လာပြီနော်!
+ko_myauk | scene2 | out | bored half-closed eyes, slow blink, flat mouth, holds out the food bag and mumbles, then rolls his eyes and shrugs | အော်ဒါ ရောက်ပြီ အန်တီ။
+ma_ma_kywe | scene1 | in | proud diva smile, chin up, winks at the camera, points at the phone and talks excitedly, flips her curly hair | ကိုမျောက်၊ ငါ့ ဖန် တစ်သန်းကို နှုတ်ဆက်လိုက်!
+ko_myauk | scene3 | in | slowly lowers his sunglasses with one finger, one eyebrow raised, unimpressed deadpan stare, sighs and drops his shoulders | အန်တီ... ကြည့်နေတာ သုံးယောက်ပဲ ရှိတယ်။ တစ်ယောက်က အန်တီ့အမေ။
+maung_bae | scene4 | out | embarrassed nervous grin, eyes darting left and right, sweating, laughs awkwardly while raising both phones, glasses slide down his beak | ကျန်တဲ့ နှစ်ယောက်က ကျွန်တော်ပါ... ဖုန်းနှစ်လုံးနဲ့။
+ma_ma_kywe | scene6 | shake | eyes go huge, jaw drops in shock, then her face crumples into dramatic crying, tears flying, hair flies up | ဘာ!!! ဘယ်လိုဖြစ်တာလဲ!
