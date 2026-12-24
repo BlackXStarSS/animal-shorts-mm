@@ -20,7 +20,7 @@ concurrency:
 jobs:
   short:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
 
@@ -40,6 +40,15 @@ jobs:
           path: studio_out/cache
           key: studio-cache-${{ github.run_id }}
           restore-keys: studio-cache-
+
+      - name: Make moving clips on Kaggle (free GPU)
+        env:
+          STUDIO_OUT: ${{ github.workspace }}/studio_out
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          pip install -q kaggle
+          python kaggle_clips.py
 
       - name: Make and post today's Short
         env:
