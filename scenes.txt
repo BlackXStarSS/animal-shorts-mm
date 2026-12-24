@@ -1,0 +1,7 @@
+# id | what the picture shows (write character keys; their looks are added automatically)
+scene1 | ma_ma_kywe waving excitedly at a smartphone on a tripod, phone seen from the back, quiet street with a small wooden tea shop
+scene2 | ko_myauk on the left holding out a takeaway food bag with a bored face, ma_ma_kywe on the right holding up her phone and smiling, quiet street outside a wooden tea shop
+scene3 | close-up of ko_myauk looking at a smartphone with a flat deadpan face, sunglasses pushed down his nose, blurred quiet street
+scene4 | maung_bae holding up two smartphones, one in each wing, nervous embarrassed grin, sweat drop, quiet street outside a tea shop
+scene5 | ma_kyaung walking past showing her phone screen, smug proud laugh, tail curled, quiet street outside a tea shop
+scene6 | close-up of ma_ma_kywe extremely shocked, jaw dropped, huge eyes, hooves on her cheeks, hair flying up, dramatic lighting

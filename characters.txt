@@ -1,0 +1,8 @@
+# key | name | robot voice | pitch | rate | look (added to every picture they are in)
+ma_ma_kywe | Ma Ma Kywe | my-MM-NilarNeural | -15Hz | -5% | a chubby gray water buffalo auntie standing on two legs, two big curved horns, curly brown hair with a pink flower, red lipstick, purple eyeshadow, gold hoop earrings, colorful longyi and blouse
+ko_myauk | Ko Myauk | my-MM-ThihaNeural | -5Hz | -10% | a skinny brown monkey standing on two legs, black sunglasses, backwards red cap, orange food delivery jacket
+maung_bae | Maung Bae | my-MM-ThihaNeural | +25Hz | +15% | a small young white duck standing upright, messy feather tuft, big round glasses, oversized blue hoodie, gaming headset around his neck
+ma_kyaung | Ma Kyaung | my-MM-NilarNeural | +15Hz | +5% | a slim sassy orange cat lady standing on two legs, long eyelashes, pink lipstick, trendy pink outfit, small handbag
+u_khway | U Khway | my-MM-ThihaNeural | -20Hz | -15% | a big chubby brown dog standing on two legs, security guard uniform and cap, whistle, sleepy eyes
+sayar_sate | Sayar Sate | my-MM-ThihaNeural | -25Hz | -10% | an old white goat standing on two legs, long white beard, small round glasses, white shirt and green longyi
+daw_sin | Daw Sin | my-MM-NilarNeural | -20Hz | -5% | a big round gray elephant auntie standing on two legs, thanaka on her cheeks, hair bun with a flower, apron over a colorful blouse and longyi

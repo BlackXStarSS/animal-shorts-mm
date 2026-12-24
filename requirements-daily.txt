@@ -1,0 +1,7 @@
+gradio_client
+edge-tts
+ffmpeg-python
+numpy
+pillow
+google-api-python-client
+google-auth
