@@ -1,12 +1,5 @@
 {
-  "next": 1,
+  "next": 0,
   "tries": 0,
-  "posted": [
-    {
-      "episode": "001_1_million_fans",
-      "date": "2026-12-24",
-      "youtube": null,
-      "moving": "7/7"
-    }
-  ]
+  "posted": []
 }
