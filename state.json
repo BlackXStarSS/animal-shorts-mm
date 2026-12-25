@@ -1,10 +1,16 @@
 {
-  "next": 1,
+  "next": 2,
   "tries": 0,
   "posted": [
     {
       "episode": "001_1_million_fans",
       "date": "2026-12-24",
+      "youtube": null,
+      "moving": "6/6"
+    },
+    {
+      "episode": "002_roast_battle",
+      "date": "2026-12-25",
       "youtube": null,
       "moving": "6/6"
     }
